@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+**/venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Env and local
+.env
+.env.local
+.env.*.local
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
